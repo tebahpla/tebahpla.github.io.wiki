@@ -1,7 +1,9 @@
 > Random
 ***
 
-My side bar rules!
+>My side bar rules!
+***
+
 [Oogle Search](https://tebahpla.github.io/oogle#gsc.tab=0)
 ***
 
