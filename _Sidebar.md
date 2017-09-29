@@ -4,7 +4,7 @@
 >My side bar rules!
 ***
 
-[Oogle Search](https://tebahpla.github.io/oogle#gsc.tab=0)
+[Oogle Search](https://tebahpla.github.io/home)
 ***
 
 [Calculator](https://tebahpla.github.io/calc)
