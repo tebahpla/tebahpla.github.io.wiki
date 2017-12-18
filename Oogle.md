@@ -1,5 +1,5 @@
 # Welcome to Oogle!
-Oogle is the search engine that greets you _and_ has video games!
-## Have fun!
+Oogle is the search engine that is cooler than Google. It gets you better results, faster.
+### Have fun!
 
 
